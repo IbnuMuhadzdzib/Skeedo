@@ -1,10 +1,3 @@
-Oke. Kali ini kita bikin yang rapi, profesional, dan siap taruh di repo.
-Tanpa drama. Tanpa setengah-setengah.
-
-Di bawah ini **README lengkap & detail** untuk project Schedule Generator lo. Tinggal copy–paste.
-
----
-
 # 📅 Schedule Generator App
 
 A modern and clean Flutter application for managing personal schedules and agendas.
